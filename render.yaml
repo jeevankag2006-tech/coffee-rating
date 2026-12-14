@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: coffee-rating
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/coffees
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
